@@ -1,9 +1,0 @@
-[2026-12-17 10:02:14] [siham] Connexion au système runvote
-[2026-12-17 10:03:52] [siham] Déconnexion du système runvote
-[2026-12-17 10:16:43] [siham] Connexion au système runvote
-[2026-12-17 10:17:27] [siham] Création du sondage n°5 (Question : 'Quelle est votre couleur préféréé ?', Fin : 2026-12-20)
-[2026-12-17 10:17:53] [siham] Vote enregistré sur le sondage n°5 (Rouge,Vert)
-[2026-12-17 10:19:32] [siham] Modification du sondage n°2 (option 2)
-[2026-12-17 10:19:49] [siham] Modification du sondage n°2 (option 3)
-[2026-12-17 10:20:47] [siham] Génération du rapport PDF stat_vote_1.pdf
-[2026-12-17 10:21:42] [siham] Génération du rapport PDF global stat_systeme.pdf
